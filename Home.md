@@ -1,1 +1,1 @@
-Welcome to the openNAMU wiki!
+오픈나무 연구소 위키에 오신걸 환영합니다(?)
